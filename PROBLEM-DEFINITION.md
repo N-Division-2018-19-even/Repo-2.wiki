@@ -69,11 +69,13 @@ RANK|OBJECTIVES
 4.|Sort Quickly
 
 ### Problem definition version 1.1
-"Design a sorting machine ; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated."
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated."
 
-### Identify the constraints
+### 1.2 Identify the constraints
 1. Cost of machine should not exceed Rs. 4000.
 2. Dimensions of machine should be less than 1.5 ft x 1.5 ft x 1.5 ft
 3. Machine should sort object of green and black color only. 
+4. Machine should sort tennis balls, T.T balls and cubes only(based on shape).
 
 ### Problem definition version 1.2
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft.It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
