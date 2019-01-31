@@ -1,3 +1,3 @@
 #GATHERING PERTINENT INFORMATION
 ##INTRODUCTION
-### Now a days industrial area requires demand for automation. Due to trending automation techniques, human effort and much of time 
+### Now a days industrial area requires demand for automation. Due to trending automation techniques, human effort and much of time loss could be prevented. The object sorting machine based on colour, shape and size has become a difficult task in recent days. These the demands for this automatic sorting machine has been increasing. The following project gives us an idea about how different objects can be sorted using Arduino machines. Thus we plan to design and implement an efficient sorting machine using Arduino mego and different types of sensors. This project is meant for giving high accuracy
