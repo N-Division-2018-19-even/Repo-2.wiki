@@ -20,3 +20,40 @@
 13.What will be the working hours of the machine?|It shall work continuously.|Function
 
 
+### Following was the information obtained through basic research and customer interaction
+**OBSERVATION AND LITERARY SURVEY**|**REQUIREMENTS**
+-|-
+1.Based on size of machine.|Dimensions(feet) 1.5 x 1.5 x 1.5
+2.Based on cost of sorter.|Less than Rs.4000
+3.Based on features of other competing products.|Machine should sort quickly.
+4.Based on the features expected by the client.|Machine should provide count of every sorted object
+5.Notification about task completion is to be given.|Simple indicator should be used
+
+### 1.1 List of design objectives
+
+a) Machine must be user-friendly. (No much human interaction or complications should be involved)
+b) Machine should sort, in as much as less time possible.
+c) Machine should sort given objects based on color, shape and size.
+d) Machine should be accurate in sorting.
+
+### 1.2 Prioritize identified design objectives
+
+Clients Objectives
+ 
+Sl no.|Objectives
+-|-
+1.|Sort Objects
+2.|Sort Quickly
+3.|Easy to use
+4.|Accuracy 
+
+### Pairwise Comparison Chart
+
+**Goals**|**Sort objects**|**Sort quickly**|**Easy to use**|**Accuracy**|**Score**
+-|-|-|-|-|-
+Sort Objects|****|1|0|1|2
+Sort Quickly|0|****|0|0|0
+Easy to use|1|1|****|1|3
+Accuracy|0|1|0|****|1
+
+
