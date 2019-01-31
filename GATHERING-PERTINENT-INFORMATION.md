@@ -38,11 +38,11 @@ The project link:- https://www.mepits.com/project/274/embedded-projects/arduino-
 SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
 -|-|-|-|-
 1|Arduino Mego|The microcontroller then runs or executes the sketch when the Arduino is powered up or reset after programming.| Based on C Programming. |https://airccse.com/ijcacs/papers/1216ijcacs03.pdf|
-2|Cable|Connecting the components|Conductivity|https://en.wikipedia.org/wiki/Electrical_cable
-3|IR Sensor|
-4|60 0r 30 RPM DC motor|
-5|Channel Relay|
-6|Potentiometer 10k|
+2|Cable|Connecting the components|Conductivity|https://en.wikipedia.org/wiki/Electrical_cable|
+3|IR Sensor|When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.|An IR sensor is basically a device which consists of a pair of an IR LED and a photodiode which are collectively called a photo-coupler or an opto-coupler.|http://maxembedded.com/2013/08/how-to-build-an-ir-sensor/|
+4|60 0r 30 RPM DC motor| Converts electrical energy into mechanical energy. | "Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
+5|Channel Relay|A relay is an electromagnetic switch that is used to turn on and turn off a circuit by a low power signal, or where several circuits must be controlled by one signal.|Electromagnetism|http://www.circuitstoday.com/working-of-relays|
+6|Potentiometer 10k|Measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells.| For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.| https://www.elprocus.com/potentiometer-construction-working-and-applications/|
 7|Breadboard 440 pts|
 8|Wire stripper|
 9|Single Strand Wire|
