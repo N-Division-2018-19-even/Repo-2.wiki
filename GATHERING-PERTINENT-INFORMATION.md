@@ -37,8 +37,10 @@ The project link:- https://www.mepits.com/project/274/embedded-projects/arduino-
 ## TABLE 1:- Information collected by various resources
 SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
 -|-|-|-|-
-1|Arduino Mego|
-2|Cable|
+1|Arduino Mego|The microcontroller then runs or executes the sketch when the Arduino is powered up or reset after programming.| Built up with the 8-bit Atmel AVR microcontroller's that are
+manufactured by Atmel or a 32-bit Atmel ARM, these microcontrollers can be programmed easily
+using the C or C++ language in the Arduino IDE.|https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+2|Cable|Connecting the components|Conductivity|https://en.wikipedia.org/wiki/Electrical_cable
 3|IR Sensor|
 4|60 0r 30 RPM DC motor|
 5|Channel Relay|
