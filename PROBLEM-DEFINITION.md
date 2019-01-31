@@ -11,15 +11,15 @@
 3.What other features are you expecting in the machine?|It should be user-friendly and quick|Objective
 4.What is the maximum load of objects to be sorted?|They will be light-weight things.|Objective
 5.On what basis do you want the packages to be sorted?|They must be sorted based on color,shape and size.|Objective
-6.Anything else that you want to add regarding the sorter?|It would be convenient if the machine could provide me with count of each sorted objects.|Objective  
+6.Anything else that you want to add regarding the sorter?|It would be convenient if the machine could provide me with count of each sorted object.|Objective  
 7.How much do you expect the cost of machine to be?|Less than Rs.4000 |Constraint
 8.What should be the size of machine for the application at your warehouse?|1.5 ft x 1.5 ft x 1.5 ft|Constraint
-9.Is there any specific color you wish to be considered for sorting?|Yes, only green and black colors should be sorted.|Constraint
+9.Is there any specific color you wish to be considered for sorting?|Yes, objects should be sorted based green and black color only.|Constraint
 10.What will be the shapes that will be sorted in the machine?|Tennis balls, T T balls, Cubes(4 cm x 4 cm x 4 cm)|Constraint
 11.Do you want the machine to work manually or automatic?|Automatic|Function
 12.Whether the machine should be fixed or movable?|Fixed at one place|Function
 13.What will be the working hours of the machine?|It shall work continuously.|Function
-
+14.How should the objects be passed to the sorting machine?|The objects will be moved over a conveyor belt and sorted out at the end.|Function
 
 ### Following was the information obtained through basic research and customer interaction
 **OBSERVATION AND LITERARY SURVEY**|**REQUIREMENTS**
@@ -75,16 +75,16 @@ RANK|OBJECTIVES
 ### 1.2 Identify the constraints
 1. Cost of machine should not exceed Rs. 4000.
 2. Dimensions of machine should be less than 1.5 ft x 1.5 ft x 1.5 ft
-3. Machine should sort object of green and black color only. 
+3. Machine should sort objects of green and black color only. 
 4. Machine should sort tennis balls, T.T balls and cubes only(based on shape).
 
 ### Problem definition version 1.2
 "Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
 
 ### 1.3 Establish Functions
-1) Sort objects based on color, shape and size.
+1) Sort objects based on mentioned constraints by employing the medium of conveyor belt.
 2) Provide the count of each sorted object.
 3) Notify about task completion.
 
 ### Problem definition version 1.3
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. Things to be sorted must be sent via a conveyor belt. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
