@@ -312,7 +312,7 @@ This power supply is a regulated center positive power supply has a compact size
 ![](https://images-eu.ssl-images-amazon.com/images/I/71UvbWv4K0L._AC_SS350_.jpg)
 
 
-##REFERENCES:-
+## REFERENCES:-
 1)	Somani, L. L. (1989). "electronic colour sorter". Dictionary of plant sciences (including horticulture). Mittal Publications. ISBN 978-81-7099-130-4.
 2)	
 3)	Kumar, Dinesh (2008). "electronic colour sorter (seed)". Definitional Glossary Of Agricultural Terms. 2. I. K. International Pvt Ltd. ISBN 978-81-906757-4-1.
