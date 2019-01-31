@@ -10,10 +10,49 @@ Belt-type Color Sorter break a smaller percentage of material (important for nut
 Chute type Color Sorter is more common especially for food. Chute sorters are usually applicable to specific products as the chute is designed with special channels for this kind of material based on sizes and shapes of the material, for example 5 mm chutes are used for rice, grain and plastic granules. Flat chutes are right for plastic flakes, such as  milk bottle flakes. 
 
 ## DIY PROJECT
-instructables.com:- How-to-Make-Color-Shorting-Machine-Arduino-Based.
+1]instructables.com:- How-to-Make-Color-Shorting-Machine-Arduino-Based.
 In this Instructable  they have  discussed how to make a simple color sorting machine machine using Arduino and TCS230,TCS3200 color sensor with servo motors.
 In this project Color sensor detect the color of candy and generate output in this output sensor data transfer to Arduino. Arduino will process those data according to code uploaded in it and command servo to move and sort color candy on basis of there color.
 https://easyeda.com/sharmaz747/ARDUINO_BASED_COLOR_SHORTING_MACHINE-0babde6e1e5b4b689246787b508acbd6.
+![](https://cdn.instructables.com/FHV/1ZI4/J5K6UIE9/FHV1ZI4J5K6UIE9.LARGE.jpg)
 
 
-https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+The project link:- https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+
+2] www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
+The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
+![](https://www.mepits.com/uploads/ckeditor/images/color%20sorting%20machine%20_1.jpg)
+The project link:- https://www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
+
+3] 
+
+
+
+
+
+
+
+
+
+## TABLE 1:- Information collected by various resources
+SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
+-|-|-|-|-
+1|Arduino Mego|
+2|Cable|
+3|IR Sensor|
+4|60 0r 30 RPM DC motor|
+5|Channel Relay|
+6|Potentiometer 10k|
+7|Breadboard 440 pts|
+8|Wire stripper|
+9|Single Strand Wire|
+10|LED assorted colour|
+11|Toy servo SG90|
+12|Stepper motor driver ULN2003|
+13|Jumper wire|
+14|12V 2A adapter| 
+
+
+
+
+
