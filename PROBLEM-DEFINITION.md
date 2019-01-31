@@ -31,10 +31,13 @@
 
 ### 1.1 List of design objectives
 
-a) Machine must be user-friendly. (No much human interaction or complications should be involved)
-b) Machine should sort, in as much as less time possible.
-c) Machine should sort given objects based on color, shape and size.
-d) Machine should be accurate in sorting.
+a)Machine must be user-friendly. (No much human interaction or complications should be involved)
+
+b)Machine should sort, in as much as less time possible.
+
+c)Machine should sort given objects based on color, shape and size.
+
+d)Machine should be accurate in sorting.
 
 ### 1.2 Prioritize identified design objectives
 
@@ -56,4 +59,21 @@ Sort Quickly|0|****|0|0|0
 Easy to use|1|1|****|1|3
 Accuracy|0|1|0|****|1
 
+**Rank of objectives**
 
+RANK|OBJECTIVES
+-|-
+1.|Easy to use
+2.|Sort Objects
+3.|Accuracy in sorting
+4.|Sort Quickly
+
+### Problem definition version 1.1
+"Design a sorting machine ; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated."
+
+### Identify the constraints
+1. Cost of machine should not exceed Rs. 4000.
+2. Dimensions of machine should be less than 1.5 ft x 1.5 ft x 1.5 ft
+3. Machine should sort object of green and black color only. 
+
+### Problem definition version 1.2
