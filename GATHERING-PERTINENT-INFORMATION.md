@@ -53,20 +53,22 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
 ## Table 2 Cost of the components/materials used
 SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 -|-|-|-
-1|Arduino Mega|825|805
+1|Arduino Mega|825|900
 2|Cable|65|60
-3|IR Sensor||179
-4|30 RPM DC motor|180| 170
-5|2 Channel relay|95|155
-6|Potentiometer 10k|50
-7|Breadboard|60|126
-8|Wire stripper||150
-9|Single Strand Wire||149
-10|LED assorted colour||100
+3|IR Sensor|60|71
+4|30 RPM DC motor|180| 275
+5|2 Channel relay|95|126
+6|Potentiometer 10k|80|69
+7|Breadboard|60|95
+8|Wire stripper|55|150
+9|Single Strand Wire|35|100
+10|LED assorted colour|20|100
 11|Toy servo SG90|125|130
-12|Stepper motor driver ULN2003|70||60
-13|Jumper wire|4rs each|
-14|12V 2A adapter|150||150
+12|Stepper motor driver ULN2003|70|60
+13|Jumper wire|60|80
+14|12V 2A adapter|150|210
+15|All in one resistor box|35|49
+16|7805 IC|15|15
 
 
 ## Material Description
