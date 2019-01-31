@@ -1,7 +1,8 @@
 # Need statement : "In cargo warehouse there is a need of sorting different packages based on shape and color. The warehouse manager is willing to automate this process."
-## Designers : Nikita Naik, Mithun Chavan, Sanobar Mateen R Morab, Shivanand Sannappannavar
-## Clients : Sir Sanjeev Kavale
-## Users : Illiterate laborers
+### Designers : Nikita Naik, Mithun Chavan, Sanobar Mateen R Morab, Shivanand Sannappannavar
+### Clients : Sir Sanjeev Kavale
+### Users : Illiterate laborers
+
 
 **QUESTION**|**ANSWER**|**CATEGORY**
 -|-|-
@@ -78,4 +79,12 @@ RANK|OBJECTIVES
 4. Machine should sort tennis balls, T.T balls and cubes only(based on shape).
 
 ### Problem definition version 1.2
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft.It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
+
+### 1.3 Establish Functions
+1) Sort objects based on color, shape and size.
+2) Provide the count of each sorted object.
+3) Notify about task completion.
+
+### Problem definition version 1.3
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
