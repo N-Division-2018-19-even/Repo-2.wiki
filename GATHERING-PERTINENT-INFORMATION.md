@@ -24,9 +24,6 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 ![](https://www.mepits.com/uploads/ckeditor/images/color%20sorting%20machine%20_1.jpg)
 The project link:- https://www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
 
-3] 
-
-
 
 
 
@@ -40,7 +37,7 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
 1|Arduino Mego|The microcontroller then runs or executes the sketch when the Arduino is powered up or reset after programming.| Based on C Programming. |https://airccse.com/ijcacs/papers/1216ijcacs03.pdf|
 2|Cable|Connecting the components|Conductivity|https://en.wikipedia.org/wiki/Electrical_cable|
 3|IR Sensor|When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.|An IR sensor is basically a device which consists of a pair of an IR LED and a photodiode which are collectively called a photo-coupler or an opto-coupler.|http://maxembedded.com/2013/08/how-to-build-an-ir-sensor/|
-4|60 0r 30 RPM DC motor| Converts electrical energy into mechanical energy. | "Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html|
+4|60 0r 30 RPM DC motor| Converts electrical energy into mechanical energy. | "Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|
 5|Channel Relay|A relay is an electromagnetic switch that is used to turn on and turn off a circuit by a low power signal, or where several circuits must be controlled by one signal.|Electromagnetism|http://www.circuitstoday.com/working-of-relays|
 6|Potentiometer 10k|Measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells.| For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.| https://www.elprocus.com/potentiometer-construction-working-and-applications/|
 7|Breadboard 440 pts|These solderless breadboards consist of holes which are used for placing the component terminals and then these holes are connected to each other using various wires.| These components have long metal leads that are designed to be inserted through holes in a printed circuit board(PCB) that are plated with a thin copper coating, which allows the components leads to be soldered to the board.|https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard
@@ -311,6 +308,33 @@ RF connectors – are used to carry radio frequency signals between circuits, te
 ### 12v 2A Adapter:-
 This power supply is a regulated center positive power supply has a compact size & light weight. Regulated stable voltage. SMPS based adapter power LED monitor (LED glow when in use) stabilized output, low ripple & low interference high efficiency & low energy consumption.
 ![](https://images-eu.ssl-images-amazon.com/images/I/71UvbWv4K0L._AC_SS350_.jpg)
+
+
+##REFERENCES:-
+1)	Somani, L. L. (1989). "electronic colour sorter". Dictionary of plant sciences (including horticulture). Mittal Publications. ISBN 978-81-7099-130-4.
+2)	
+3)	Kumar, Dinesh (2008). "electronic colour sorter (seed)". Definitional Glossary Of Agricultural Terms. 2. I. K. International Pvt Ltd. ISBN 978-81-906757-4-1.
+4)	
+5)	Malhotra, Deepak; Taylor, Patrick R.; Spiller, Erik; LeVier, Marc (2009). "Other separation processes". Recent Advances in Mineral Processing Plant Design. SME. ISBN 978-0-87335-316-8.
+6)	Scheirs, John (1998). "Optical Sorting". Polymer recycling: science, technology, and applications. Wiley. ISBN 978-0-471-97054-5.
+7)  https://blog.arduino.cc/2016/07/20/this-arduino-machine-will-sort-your-skittles-by-color/
+8)  https://www.motioncontroltips.com/faq-what-are-stepper-drives-and-how-do-they-work/
+9)  https://easyeda.com/sharmaz747/ARDUINO_BASED_COLOR_SHORTING_MACHINE-0babde6e1e5b4b689246787b508acbd6.
+10) https://www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
+11) https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+12) https://en.wikipedia.org/wiki/Electrical_cable
+13) http://maxembedded.com/2013/08/how-to-build-an-ir-sensor/
+14) http://www.circuitstoday.com/working-of-relays
+15) https://www.elprocus.com/potentiometer-construction-working-and-applications/
+16) https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard
+17) https://en.wikipedia.org/wiki/Light-emitting_diode
+18) https://engineering.eckovation.com/servo-motor-types-working-principle-explained/
+19) https://www.motioncontroltips.com/faq-what-are-stepper-drives-and-how-do-they-work/
+20) http://blog.sparkfuneducation.com/what-is-jumper-wire
+21) https://en.wikipedia.org/wiki/AC_adapter
+
+
+
 
 
 
