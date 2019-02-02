@@ -74,10 +74,12 @@ RANK|OBJECTIVES
 
 ### 1.3 Establish Functions
 1)Machine will accept the objects to be sorted.
-2)Machine will
-3) Machine will sort the objects.
-4) Display count each sorted object.
-3) Notify about task completion.
+
+2)Machine will sort the objects.
+
+3)Display count each sorted object.
+
+4)Notify about task completion.
 
 ### Problem definition version 1.3
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. Things to be sorted must be sent via a conveyor belt. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
+"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
