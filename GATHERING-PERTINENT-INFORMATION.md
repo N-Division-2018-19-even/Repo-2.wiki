@@ -7,14 +7,22 @@
 
 ### 
 ## DIY PROJECT
-1]instructables.com:- How-to-Make-Color-Shorting-Machine-Arduino-Based.
+### 1]instructables.com:- How-to-Make-Color-Shorting-Machine-Arduino-Based.
+
 In this Instructable  they have  discussed how to make a simple color sorting machine machine using Arduino and TCS230,TCS3200 color sensor with servo motors.
 In this project Color sensor detect the color of candy and generate output in this output sensor data transfer to Arduino. Arduino will process those data according to code uploaded in it and command servo to move and sort color candy on basis of there color.
 https://easyeda.com/sharmaz747/ARDUINO_BASED_COLOR_SHORTING_MACHINE-0babde6e1e5b4b689246787b508acbd6.
 ![](https://cdn.instructables.com/FHV/1ZI4/J5K6UIE9/FHV1ZI4J5K6UIE9.LARGE.jpg)
 
-
 The project link:- https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
+
+### 2]Shape sorting machine
+Here they have explained how a shape sorter is working using the sensors.
+
+![](https://user-images.githubusercontent.com/47204757/52160316-5954d000-26d9-11e9-9c13-33f45b95a23c.jpg)
+
+https://www.youtube.com/watch?v=F_4-iwNcRfU
+
 
 ## TABLE 1:- Information collected by various resources
 SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
