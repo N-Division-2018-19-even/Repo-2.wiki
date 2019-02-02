@@ -16,56 +16,29 @@ https://easyeda.com/sharmaz747/ARDUINO_BASED_COLOR_SHORTING_MACHINE-0babde6e1e5b
 
 The project link:- https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 
-2] www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
-The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
-![](https://www.mepits.com/uploads/ckeditor/images/color%20sorting%20machine%20_1.jpg)
-The project link:- https://www.mepits.com/project/274/embedded-projects/arduino-based-color-sorting-machine
-
-
-
-
-
-
-
-
 ## TABLE 1:- Information collected by various resources
 SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING|PRINCIPLE IDENTIFIED|LINKS
 -|-|-|-|-
 1|Arduino Mego|The microcontroller then runs or executes the sketch when the Arduino is powered up or reset after programming.| Based on C Programming. |https://airccse.com/ijcacs/papers/1216ijcacs03.pdf|
-2|Cable|Connecting the components|Conductivity|https://en.wikipedia.org/wiki/Electrical_cable|
-3|IR Sensor|When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.|An IR sensor is basically a device which consists of a pair of an IR LED and a photodiode which are collectively called a photo-coupler or an opto-coupler.|http://maxembedded.com/2013/08/how-to-build-an-ir-sensor/|
-4|60 0r 30 RPM DC motor| Converts electrical energy into mechanical energy. | "Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".|
-5|Channel Relay|A relay is an electromagnetic switch that is used to turn on and turn off a circuit by a low power signal, or where several circuits must be controlled by one signal.|Electromagnetism|http://www.circuitstoday.com/working-of-relays|
-6|Potentiometer 10k|Measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells.| For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.| https://www.elprocus.com/potentiometer-construction-working-and-applications/|
-7|Breadboard 440 pts|These solderless breadboards consist of holes which are used for placing the component terminals and then these holes are connected to each other using various wires.| These components have long metal leads that are designed to be inserted through holes in a printed circuit board(PCB) that are plated with a thin copper coating, which allows the components leads to be soldered to the board.|https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard
-8|Wire stripper|-|-|
-9|Single Strand Wire|-|conductivity|
-10|LED assorted colour|Convert electrical energy into light|Heavily doped p-n junction which under forward bias emits spontaneous radiation.|https://en.wikipedia.org/wiki/Light-emitting_diode
-11|Toy servo SG90|Basically a servo motor is a closed-loop servomechanism that uses position feedback to control its motion and final position. Moreover the input to its control is a signal ( either analogue or digital ) representing the position commanded for the output shaft .|Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN.|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/
-12|Stepper motor driver ULN2003|A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor.|Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.|https://www.motioncontroltips.com/faq-what-are-stepper-drives-and-how-do-they-work/
-13|Jumper wire| Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering|-|http://blog.sparkfuneducation.com/what-is-jumper-wire
-14|12V 2A adapter| AC adapters are used with electrical devices that require power but do not contain internal components to derive the required voltage and power from mains power.|-|https://en.wikipedia.org/wiki/AC_adapter
+2|IR Sensor|When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.|An IR sensor is basically a device which consists of a pair of an IR LED and a photodiode which are collectively called a photo-coupler or an opto-coupler.|http://maxembedded.com/2013/08/how-to-build-an-ir-sensor/|
+3|Breadboard 440 pts|These solderless breadboards consist of holes which are used for placing the component terminals and then these holes are connected to each other using various wires.| These components have long metal leads that are designed to be inserted through holes in a printed circuit board(PCB) that are plated with a thin copper coating, which allows the components leads to be soldered to the board.|https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard
+4|LED assorted colour|Convert electrical energy into light|Heavily doped p-n junction which under forward bias emits spontaneous radiation.|https://en.wikipedia.org/wiki/Light-emitting_diode
+5 |Toy servo SG90|Basically a servo motor is a closed-loop servomechanism that uses position feedback to control its motion and final position. Moreover the input to its control is a signal ( either analogue or digital ) representing the position commanded for the output shaft .|Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN.|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/
+6|Jumper wire| Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering|-|http://blog.sparkfuneducation.com/what-is-jumper-wire
+7|12V 2A adapter| AC adapters are used with electrical devices that require power but do not contain internal components to derive the required voltage and power from mains power.|-|https://en.wikipedia.org/wiki/AC_adapter
 
 
 ## Table 2 Cost of the components/materials used
 SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 -|-|-|-
 1|Arduino Mega|825|900
-2|Cable|65|60
-3|IR Sensor|60|71
-4|30 RPM DC motor|180| 275
-5|2 Channel relay|95|126
-6|Potentiometer 10k|80|69
-7|Breadboard|60|95
-8|Wire stripper|55|150
-9|Single Strand Wire|35|100
-10|LED assorted colour|20|100
-11|Toy servo SG90|125|130
-12|Stepper motor driver ULN2003|70|60
-13|Jumper wire|60|80
-14|12V 2A adapter|150|210
-15|All in one resistor box|35|49
-16|7805 IC|15|15
+2|IR Sensor|60|71
+3|Breadboard|60|95
+4|LED assorted colour|20|100
+5|Toy servo SG90|125|130
+6|Stepper motor driver ULN2003|70|60
+7|Jumper wire|60|80
+8|12V 2A adapter|150|210
 
 
 ## Material Description
