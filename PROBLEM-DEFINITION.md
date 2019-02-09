@@ -13,7 +13,7 @@
 5.Do you want the machine to work manually or automatic?|As much as possible human intervention is to be avoided. Thus machine shall be automatic or semi-automatic.|Objective
 6.How much do you expect the cost of machine to be?|Less than Rs.4000 |Constraint
 7.What should be the size of machine for the application at your warehouse?|1.5 ft x 1.5 ft x 1.5 ft|Constraint
-8.Is there any specific color you wish to be considered for sorting?|Yes, objects should be sorted based green and black color only.|Constraint
+8.Is there any specific color you wish to be considered for sorting?|Yes, objects should be sorted on based green and black color only.|Constraint
 9.Will there be any particular shapes that will be sorted in the machine?|Client requires sorting of tennis balls, T.T. balls and cubes(4 cm x 4 cm x 4 cm) only.|Constraint
 10.Whether the machine should be fixed or movable?|Fixed at one place|Constraint
 11.What basic functionality are you expecting?|Machine will sort the packages based on opted combination.|Function
@@ -79,9 +79,11 @@ RANK|OBJECTIVES
 
 3)Machine will sort the objects.
 
-4)Display count each sorted object.
+4)Store the sorted objects in containers provided.
 
-5)Notify about task completion.
+5)Display count each sorted object.
+
+6)Notify about task completion.
 
 ### Problem definition version 1.3
 "Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
