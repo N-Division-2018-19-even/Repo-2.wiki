@@ -6,25 +6,35 @@ Problem definition:
 ### Inputs and outputs for the system
 INPUT|OUTPUT
 -|-
-Electrical energy|Heat, Mechanical energy
+Electrical energy|Heat
 Unsorted objects(T.T. balls, tennis balls and cubes)|Sorted objects
 Data|Count of sorted objects, Notification 
 
 ### BLACK BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/47204757/52514730-578b8f00-2c3a-11e9-9816-a7143b09b5ef.jpg)
+
 
 ### Main Functions of the system
-1)Accept the objects from user one-by-one.
-
-2)Sense the size, shape and color of object.
-
-3)Sort the objects automatically.
-
-4)Store them accordingly.
-
-5)Notify about task completion.
-
-6)Display count of each sorted object.
+1) Sorting 
+2) Notifying
 
 ### User-interaction and system behavior
+USER-INTERACTION|SYSTEM BEHAVIOR
+-|-
+Switch the machine on.|Check if the container to store unsorted objects is empty.
+_|Ask user to dump all the objects which are to be sorted.
+Provide the machine, with objects to be sorted.|Accept the objects .
+_|Store the objects
+Give command to 'begin with sorting'.|Accept the command.
+_|Begin sorting process.
+_|Accept the objects one-by-one.
+_|Recognize color of objects.
+_|Sense shape of objects. 
+_|Recognize size of object.
+_|Put the objects in respective containers based on their shape, size and color.
+_|Store sorted objects.
+_|Notify about task completion.
+_|Display count of all the various objects
+Accept the sorted objects along with count.|Ask if user wants to continue with another round of segregation or stop and exit.
+Enter choice|Based on users choice either, begin with the above process again or power off the sorter.
+
 
