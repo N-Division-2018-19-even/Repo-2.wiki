@@ -11,8 +11,7 @@ Unsorted objects(T.T. balls, tennis balls and cubes)|Sorted objects
 Data|Count of sorted objects, Notification 
 
 ### BLACK BOX REPRESENTATION
-
-
+![](https://user-images.githubusercontent.com/47204757/52529109-1d8dbc00-2d12-11e9-9556-40dcf79a042b.jpg)
 ### Main Functions of the system
 1) Sorting 
 2) Notifying
