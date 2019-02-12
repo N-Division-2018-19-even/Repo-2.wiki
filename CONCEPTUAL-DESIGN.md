@@ -13,8 +13,9 @@ Data|Count of sorted objects, Notification
 ### BLACK BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/47204757/52529109-1d8dbc00-2d12-11e9-9556-40dcf79a042b.jpg)
 ### Main Functions of the system
-1) Sorting 
-2) Notifying
+1) Placing
+2) Sorting
+3) Notifying
 
 ### User-interaction and system behavior
 USER-INTERACTION|SYSTEM BEHAVIOR
@@ -22,7 +23,7 @@ USER-INTERACTION|SYSTEM BEHAVIOR
 Switch the machine on.|Check if the container to store unsorted objects is empty.
 _|Ask user to dump all the objects which are to be sorted.
 Provide the machine, with objects to be sorted.|Accept the objects .
-_|Store the objects
+_|Store the objects and then place it one by one.
 Give command to 'begin with sorting'.|Accept the command.
 _|Begin sorting process.
 _|Accept the objects one-by-one.
@@ -35,5 +36,12 @@ _|Notify about task completion.
 _|Display count of all the various objects
 Accept the sorted objects along with count.|Ask if user wants to continue with another round of segregation or stop and exit.
 Enter choice|Based on users choice either, begin with the above process again or power off the sorter.
+
+
+
+### FUNTIONAL TREE:-
+
+
+
 
 
