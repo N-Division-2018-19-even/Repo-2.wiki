@@ -46,6 +46,8 @@ Enter choice|Based on users choice either, begin with the above process again or
 ### GLASS BOX:-
 
 
+![picture2](https://user-images.githubusercontent.com/46932755/52662411-fcb39b00-2eb8-11e9-8973-f59d9d323b1d.png)
+
 
 
 
