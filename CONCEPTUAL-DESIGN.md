@@ -39,7 +39,9 @@ Enter choice|Based on users choice either, begin with the above process again or
 
 
 
-### FUNTIONAL TREE:-
+### FUNTIONAL TREE:- 
+
+![picture1](https://user-images.githubusercontent.com/46932755/52656296-e1419380-2eaa-11e9-9c02-346660140693.png)
 
 
 
