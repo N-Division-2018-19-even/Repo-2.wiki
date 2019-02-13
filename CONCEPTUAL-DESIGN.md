@@ -59,7 +59,6 @@ Enter choice|Based on users choice either, begin with the above process again or
 
 ### Morphological Chart
 
-![mor](https://user-images.githubusercontent.com/46932755/52691902-24d1e700-2f17-11e9-836f-055f2df65782.png)
 
 ### CONCEPTUAL DESIGNS:
 **DESIGN 1 :**
