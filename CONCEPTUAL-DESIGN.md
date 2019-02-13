@@ -62,10 +62,10 @@ Enter choice|Based on users choice either, begin with the above process again or
 ![mor](https://user-images.githubusercontent.com/46932755/52691902-24d1e700-2f17-11e9-836f-055f2df65782.png)
 
 ### CONCEPTUAL DESIGNS:
-**DESIGN 1 : **
+**DESIGN 1 :**
 
 ![img_20190213_115453](https://user-images.githubusercontent.com/46932755/52692082-c2c5b180-2f17-11e9-8a96-841127998631.jpg)
 
-**DESIGN 2 : **
+**DESIGN 2 :** 
 
-
+![](https://user-images.githubusercontent.com/47204757/52693921-24286780-2f8e-11e9-8c27-a9ba2683fadf.jpg)
