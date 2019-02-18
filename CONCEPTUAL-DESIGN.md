@@ -24,7 +24,7 @@ Data|Count of sorted objects, Notification
 ### PLACING
 USER-INTERACTION|SYSTEM BEHAVIOR
 -|-
-Switch the machine on.|Check weather the container to store unsorted objects is empty.
+Switch the machine on.|Check weather the container that store unsorted objects is empty.
 _|Ask user to dump all the objects which are to be sorted.
 Provide the machine, with objects to be sorted.|Accept the objects .
 _|Store the objects and then place it one by one.
