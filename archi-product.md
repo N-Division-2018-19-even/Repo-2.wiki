@@ -9,20 +9,42 @@ Sl.No|Sub System Name
 3|Notifying
 
 
-![subsystem 1](https://user-images.githubusercontent.com/46932755/53081037-dbe9d780-34ae-11e9-8866-5af8df6606d4.png)
- 
-### interaction details
+### SUB SYSTEM 1:
+INTERACTIONS|SUB SYSTEM 2| SUB SYSTEM 3
+-|-|-
+Energy Interaction||0
+Data Interaction|1|0
+Material Interaction|1|0
+Spatial Interaction|1|0
+
+#### Description:
+ Data interaction of subsystem 1 with respect to sub system 2: Data signals will flow so that only one object comes at a time to the subsystem 2.
+Material interaction of subsystem 1 with respect to sub system 2: Materials will flow from subsystem 1 to subsystem 2.
+Spatial Interaction: 
+
+
+### SUB SYSTEM 2 :
+INTERACTIONS|SUB SYSTEM 1| SUB SYSTEM 3
+-|-|-
+Energy Interaction|1|1
+Data Interaction|1|1
+Material Interaction|1|1
+Spatial Interaction|1|1
+
+Description: 
 
 
 
-![system 2](https://user-images.githubusercontent.com/46932755/53081049-e1472200-34ae-11e9-8d4f-2fae93cadd02.png)
+### SUB SYSTEM 3:
+INTERACTIONS|SUB SYSTEM 1| SUB SYSTEM 2
+-|-|-
+Energy Interaction|0|1
+Data Interaction|0|1
+Material Interaction|0|1
+Spatial Interaction|0|1
 
-### interaction details
 
 
-
-![sub system 3](https://user-images.githubusercontent.com/46932755/53081054-e5733f80-34ae-11e9-82e4-34be9cb6c6a0.png)
-### interaction details.
 
 
 
