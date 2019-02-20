@@ -22,24 +22,20 @@ Total|||||
 ## justification:
 Design Idea No.|Objectives|Score given|Justification|
 -|-|-|-|
-1.|Safety|-|-|
--|Ease of use|-|-|
--|Portability|-|-|
--|Use of standard parts|-|-|
--|Cost|-|-|
-2.|Safety|-|-|
--|Ease of use|-|-|
--|Portability|-|-|
--|Use of standard parts|-|-|
--|Cost|-|-|
-3.|Safety|-|-|
--|Ease of use|-|-|
--|Portability|-|-|
--|Use of standard parts|-|-|
--|Cost|-|-|
-4.|Safety|-|-|
--|Ease of use|-|-|
--|Portability|-|-|
--|Use of standard parts|-|-|
--|Cost|-|-|
+1.|Sort objects|-|-|
+-|Sort accurately|-|-|
+-|Easy to use|-|-|
+-|Sort quickly|-|-|
+2.|Sort objects|-|-|
+-|Sort accurately|-|-|
+-|Easy to use|-|-|
+-|Sort quickly|-|-|
+3.|Sort objects|-|-|
+-|Sort accurately|-|-|
+-|Easy to use|-|-|
+-|Sort quickly|-|-|
+4.|Sort objects|-|-|
+-|Sort accurately|-|-|
+-|Easy to use|-|-|
+-|Sort quickly|-|-|
 
