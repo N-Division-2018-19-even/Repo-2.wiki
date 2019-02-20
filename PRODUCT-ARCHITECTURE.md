@@ -1,14 +1,11 @@
 
-
-
-
 ## Identified Sub Systems List: 
 
 Sl.No|Sub System Name
 -|-
 1|Storing and placing
 2|Sorting
-3|Notifying
+3|Control Unit
 
 
 ### SUB SYSTEM 1:
@@ -25,7 +22,7 @@ Spatial Interaction|1|0
 Data interaction : Data signals will flow so that only one object comes at a time to the subsystem 2.
 
 Material interaction : Unsorted objects will flow from subsystem 1 to subsystem 2.
-
++
 Spatial Interaction : Since the materials need to flow from  subsystem 1 to subsystem 2, both the systems should be attached.
 
 ### SUB SYSTEM 2 :
