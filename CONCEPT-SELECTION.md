@@ -1,5 +1,5 @@
-## Weightage assigned to prioritized objectives 
-Objectives|Weightage
+## Weight-age assigned to prioritized objectives 
+Objectives|Weight-age
 -|-
 Sort Objects|8
 Sort accurately|7
@@ -7,13 +7,13 @@ Easy to Use|6
 Sort Quickly|4
 
 ### PUGH Chart
-Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
+Objectives|Weight-age|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
-Sort Objects|8||||
-Sort accurately|7||||
-Easy to Use|6||||
-Sort Quickly|4||||
-+Score|||||
+Sort Objects|8|datum|+|+||
+Sort accurately|7|datum|++|-||
+Easy to Use|6|datum|+|+||
+Sort Quickly|4|datum|--|++||
++Score||4|15||
 -Score|||||
 Total|||||
 
