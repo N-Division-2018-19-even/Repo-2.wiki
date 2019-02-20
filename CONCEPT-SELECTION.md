@@ -1,5 +1,5 @@
-## Weight-age assigned to prioritized objectives 
-Objectives|Weight-age
+## Weightage assigned to prioritized objectives 
+Objectives|Weightage
 -|-
 Sort Objects|8
 Sort accurately|7
