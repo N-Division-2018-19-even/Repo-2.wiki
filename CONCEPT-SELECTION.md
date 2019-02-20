@@ -6,20 +6,20 @@ Sort accurately|7
 Easy to Use|6
 Sort Quickly|4
 
-Interaction details between subsystems
 ### PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
-Safety|||||
-Ease of use|||||
-Protability|||||
-Use of standerd parts|||||
-Cost|||||
+Sort Objects|8||||
+Sort accurately|7||||
+Easy to Use|6||||
+Sort Quickly|4||||
 +Score|||||
 -Score|||||
 Total|||||
 
-## justification:
+
+## Justification:
+
 Design Idea No.|Objectives|Score given|Justification|
 -|-|-|-|
 1.|Sort objects|-|-|
@@ -38,4 +38,3 @@ Design Idea No.|Objectives|Score given|Justification|
 -|Sort accurately|-|-|
 -|Easy to use|-|-|
 -|Sort quickly|-|-|
-
