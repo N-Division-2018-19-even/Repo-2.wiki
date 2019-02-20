@@ -36,7 +36,7 @@
 
 a)Machine must be user-friendly. (No much human interaction or complications should be involved)
 
-b)Machine should sort given objects based on color, shape and size.
+b)Machine should sort on simple mechanisms and principles.
 
 c)Machine should sort, in as much as less time possible.
 
@@ -48,9 +48,9 @@ e)Machine should cost less.
 
 ### Pairwise Comparison Chart
 
-**Goals**|**Sort objects**|**Sort quickly**|**Easy to use**|**Sort Accurately**|**Score**
+**Goals**|**Simplicity**|**Sort quickly**|**Easy to use**|**Sort Accurately**|**Score**
 -|-|-|-|-|-
-Sort Objects|****|1|1|1|3
+Simplicity |****|1|1|1|3
 Sort Quickly|0|****|0|0|0
 Easy to use|0|1|****|1|2
 Sort Accurately|0|1|0|****|1
@@ -59,14 +59,14 @@ Sort Accurately|0|1|0|****|1
 
 RANK|OBJECTIVES
 -|-
-1.|Machine should sort given objects based on color, shape and size.
+1.|Machine should sort on simple mechanisms and principles.
 2.|Machine must be user-friendly. (No much human interaction or complications should be involved)
 3.|Machine should be accurate in sorting.
 4.|Machine should sort, in as much as less time possible.
 
 ### Problem definition version 1.1
 
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated."
+"Design a sorting machine; which adapts simple mechanisms and principles, is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated."
 
 ### 1.2 Identify the constraints
 
@@ -78,7 +78,7 @@ RANK|OBJECTIVES
 
 ### Problem definition version 1.2
 
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft.The machine shall also have a storage facility to store unsorted objects. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
+"Design a sorting machine; which adapts simple mechanisms and principles, is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, also its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft.The machine shall also have a storage facility to store unsorted objects. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only."
 
 ### 1.3 Establish Functions
 
@@ -100,4 +100,4 @@ RANK|OBJECTIVES
 
 ### Problem definition version 1.3
 
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. The machine shall also have a storage facility to store unsorted objects. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. The machine should accept the bulk of objects(maximum 30) and store them; further it should take unsorted objects one-by-one and sort them based on provided constraints. The sorter should provide with the count of each type of sorted objects, store them or have provision to cluster them and also notify about the task completion."
+"Design a sorting machine; which adapts simple mechanisms and principles, is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. The machine shall also have a storage facility to store unsorted objects. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. The machine should accept the bulk of objects(maximum 30) and store them; further it should take unsorted objects one-by-one and sort them based on provided constraints. The sorter should provide with the count of each type of sorted objects, store them or have provision to cluster them and also notify about the task completion."
