@@ -66,5 +66,7 @@ Design Idea No.|Objectives|Score given|Justification|
 
 ## FUNCTIONAL TREE Vs COMPONENT HIERARCHY:
 
+![function n component hierarchy](https://user-images.githubusercontent.com/46932755/53194120-7e957980-35c7-11e9-91e8-82ecf890ea5e.png)
+
 
 
