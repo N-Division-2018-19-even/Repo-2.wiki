@@ -58,6 +58,10 @@ Design Idea No.|Objectives|Score given|Justification|
 | |Sort quickly|+4|It uses image processing for detection, conveyor belt for movement and disk to store which rotates automatically on sensing all parameters. Therefore it is quick, as it avoids any intermediate steps from sorting to dispensing.  
 
 
+## Clustering of sub-function and functions in to sub system in glass box.
+
+
+
 ## Identified list of Subsystems:
   1)Storing Unit
 
