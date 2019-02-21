@@ -56,3 +56,15 @@ Design Idea No.|Objectives|Score given|Justification|
 | |Sort accurately|-7|The disk used to store sorted objects may gain more torque and end up in wrong position thus, there is probability of inaccuracy
 | |Easy to use|+6|The user will find collection of objects quiet easier than what other designs involve. It is because of a single storage unit with six compartments, making collection of sorted materials easier.
 | |Sort quickly|+4|It uses image processing for detection, conveyor belt for movement and disk to store which rotates automatically on sensing all parameters. Therefore it is quick, as it avoids any intermediate steps from sorting to dispensing.  
+
+
+## Identified list of Subsystems:
+1)Storing Unit
+2)Sorting Unit
+3)Dispensing Unit
+
+
+## FUNCTIONAL TREE Vs COMPONENT HIERARCHY:
+
+
+
