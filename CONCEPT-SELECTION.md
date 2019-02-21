@@ -59,10 +59,11 @@ Design Idea No.|Objectives|Score given|Justification|
 
 
 ## Identified list of Subsystems:
-1)Storing Unit
-2)Sorting Unit
-3)Dispensing Unit
+  1)Storing Unit
 
+  2)Sorting Unit
+
+  3)Dispensing Unit
 
 ## FUNCTIONAL TREE Vs COMPONENT HIERARCHY:
 
