@@ -68,3 +68,11 @@ Enter choice|Based on users choice either, begin with the above process again or
 **DESIGN 2 :** 
 
 ![](https://user-images.githubusercontent.com/47204757/52693921-24286780-2f8e-11e9-8c27-a9ba2683fadf.jpg)
+
+**DESIGN 3 :** 
+
+![](https://user-images.githubusercontent.com/47204757/53216094-6d0caa00-3679-11e9-884a-1f83023ad04f.jpg)
+
+**DESIGN 4 :** 
+
+![](https://user-images.githubusercontent.com/47204757/53216285-194e9080-367a-11e9-8029-0992fb158b44.jpg)
