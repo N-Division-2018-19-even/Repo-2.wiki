@@ -60,7 +60,7 @@ Design Idea No.|Objectives|Score given|Justification|
 
 ## Clustering of sub-function and functions in to sub system in glass box.
 
-
+![](https://user-images.githubusercontent.com/47204757/53216809-cd045000-367b-11e9-9c81-babe34fff359.png)
 
 ## Identified list of Subsystems:
   1)Storing Unit
