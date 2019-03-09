@@ -1,5 +1,5 @@
 ## Weight-age assigned to prioritized objectives 
-Objectives|Weight-age
+Objectives|Weightage
 -|-
 Simplicity in machine|8
 Sort accurately|7
@@ -7,7 +7,7 @@ Easy to Use|6
 Sort Quickly|4
 
 ### PUGH Chart
-Objectives|Weight-age|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
+Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
 Simplicity in machine|8|datum|+|-|+|
 Sort accurately|7|datum|+|+|-|
