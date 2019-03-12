@@ -7,3 +7,5 @@
 ### LCD Display
 ![](https://user-images.githubusercontent.com/46927306/54141083-01815580-444b-11e9-8863-c61b89c4f4aa.jpg)
 ### Flow Chart
+###Subsystem 1
+![](https://user-images.githubusercontent.com/46927306/54227823-c48a9100-4526-11e9-8110-4606d4c15182.jpg)
