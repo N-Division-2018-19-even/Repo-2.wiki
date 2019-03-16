@@ -3,7 +3,7 @@
 ### DC Motor
 ![](https://user-images.githubusercontent.com/46927306/54140676-2fb26580-444a-11e9-91f9-c92890803069.jpg)
 ### Servo Motor
-
+![](https://user-images.githubusercontent.com/46927306/54478734-84cfec00-483b-11e9-8f78-99b126b5c74e.png)
 ### LCD Display
 ![](https://user-images.githubusercontent.com/46927306/54141083-01815580-444b-11e9-8863-c61b89c4f4aa.jpg)
 ### IR Sensor
