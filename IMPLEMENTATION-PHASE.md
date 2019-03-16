@@ -13,4 +13,4 @@
 ![](https://user-images.githubusercontent.com/46927306/54228066-5eead480-4527-11e9-9652-06068d17410f.jpg)
 
 ### Subsytem 3
-![subsystem 3](https://user-images.githubusercontent.com/46932755/54470616-1e2dce00-4768-11e9-99ab-b1edc70b13db.png)
+
