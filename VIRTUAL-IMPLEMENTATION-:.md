@@ -3,9 +3,11 @@
 
 
 ## FLOWCHART-
+![Picture1](https://user-images.githubusercontent.com/46932755/56981578-0d78c200-6b34-11e9-8e26-2c92db83d423.png)
 
 
 ## CIRCUIT DIAGRAM-
+
 ## BILL OF MATERIALS-
 
 # SUBSYSTEM 2:
