@@ -32,6 +32,17 @@ Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 ## FLOWCHART-
 ## CIRCUIT DIAGRAM-
 ## BILL OF MATERIALS-
+Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
+-|-|-|-|-
+1|Acrylic sheet|21cm*7cm|1|Laser cutting|
+2|Nuts and bolts|M4*20,M4*35|32,16|=|
+3|belt|=|=|=|			
+4|DC Motor|10 rpm|1|=|			
+5|Nylon rod|=|=|=|	
+6|Camera|=|1|=|			
+7|Foam sheet|=|=|cutting,champhering|		
+
+
 
 # SUBSYSTEM 3:
 ## IMAGE-
@@ -39,5 +50,14 @@ Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 ## CIRCUIT DIAGRAM-
 
 ## BILL OF MATERIALS-
+Sn.no|Name of the consumable|Specification|Quantity|Fabrication|
+-|-|-|-|-|
+1|Foam sheet|=|=|+|		
+2|Gears (2:1 ratio)|=|=|+|		
+3|Nuts and bolts|=|=|+|	
+4|Servo motor|=|=|+|		
+5|Nylon rod|=|=|+|			
+
+
 
 
