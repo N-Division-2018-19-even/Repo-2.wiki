@@ -9,4 +9,11 @@ Initially the objects to be sorted  are dumped in the container  and then the pr
 
 ## Program
 
-## Subsystem 1
+## Subsystem 1:
+
+
+![sprnt 1](https://user-images.githubusercontent.com/46932755/57321371-d0599480-711e-11e9-9d0b-d03e9bdb2651.jpg)
+![sprint 1](https://user-images.githubusercontent.com/46932755/57321390-db142980-711e-11e9-8913-50795cd70348.jpg)
+
+
+
