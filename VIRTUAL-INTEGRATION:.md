@@ -1,4 +1,5 @@
 ## IMAGE OF ASSEMBLY OF ENTIRE SYSTEM:
+![Screenshot (12)](https://user-images.githubusercontent.com/46932755/57311874-16582d80-710a-11e9-9b80-75512d7968db.png)
 ## FLOW CHART OF ENTIRE SYSTEM:
 ![picture1](https://user-images.githubusercontent.com/46932755/52656296-e1419380-2eaa-11e9-9c02-346660140693.png)
 ## CIRCUIT DIAGRAM OF ENTIRE SYSTEM:
