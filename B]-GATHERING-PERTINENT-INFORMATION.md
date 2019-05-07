@@ -51,110 +51,29 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 
 ## Material Description
 ### 1) Arduino Mega
-The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or Diecimila. The Mega 2560 is an update to the Arduino Mega, which it replaces.
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_iso_1_.jpg)
 
 ### 2) Cables:
-This is a Cable For Arduino UNO/MEGA (USB A to B). You can use it to connect “Arduino Uno”, “Arduino Mega 2560″ or any board with the USB female A port of your computer.
-
+This is a Cable For Arduino UNO/MEGA. You can connect your laptops or other devices through this cable. 
 ![](https://robokits.co.in/bmz_cache/8/8964c871b8799c70ed4f27bf84dff88f.image.350x262.jpg)
-
-Features:
-
-USB Type: Type-A to Type-B.
-Length: 1.5 meter.
-Fully compatible with the PC.
-
 
 ### 3) IR SENSOR:-
 
-IR Infrared Obstacle Avoidance Sensor Module has a pair of infrared transmitting and receiving tubes. When the transmitted light waves are reflected back, the reflected IR waves will be received by the receiver tube. The onboard comparator circuitry does the processing and the green indicator LED comes to life.
-
-
-The module features a 3 wire interface with Vcc, GND and an OUTPUT pin on its tail. It works fine with 3v3 to 5V levels. Upon hindrance/reflectance, the output pin gives out a digital signal (a low-level signal). The onboard preset helps to fine tune the range of operation, effective distance range is 2cm to 80cm.
-
+IR Infrared Obstacle Avoidance Sensor Module has a pair of infrared transmitting and receiving tubes.When the IR sensor senses an object it send '0' output. And when the IR sensor senses Nothing it gives '1' as output
 ![](https://robokits.co.in/bmz_cache/f/f6c1f17598a7c3228dfdc9c31400b9b0.image.350x262.jpg)
 
-Features:
 
-Onboard detection indication
-Effective distance range of 2cm to 80cm
-A preset knob to fine-tune distance range
-There is an obstacle, the green indicator light on the circuit board
-Detection distance: 2 ~ 30cm
-Detection angle: 35 °
-Comparator chip: LM393
-3mm screw holes for easy mounting
-Dimensions: 48 x 14 x 8 mm (LxWxH)
-Weight: 3gm
-Package Includes:
-
-1 x IR Infrared Obstacle Avoidance Sensor Module
-
-### 4)30 RPM DC motor:
-30RPM 12V DC geared motors for robotics applications. It gives a massive torque of 60Kgcm. The motor comes with metal gearbox and off-centered shaft. Integrated Quad encoder precise position and speed control, 88560 Counts per Revolution.
+### 4)10 RPM DC motor:
+10RPM 12V DC geared motors for robotics applications. The motor comes with metal gearbox and off-centered shaft. 
 
 ![](https://robokits.co.in/bmz_cache/9/9630b1e880ecff8d278f5a0609833090.image.350x262.jpg)
-Features
 
-Motor with Quad encoder
-30RPM 12V DC motors with Metal Gearbox and Metal Gears
-18000 RPM base motor
-88560 Counts per Revolution.
-6mm Dia shaft with M3 thread hole
-Gearbox diameter 37 mm.
-Motor Diameter 28.5 mm
-Length 63 mm without shaft
-Shaft length 30mm
-170gm weight
-60kgcm torque
-No-load current : 800 mA, Load current : upto 7.5 A(Max)
-Encoder Motor Pinouts
-
-Black: Gnd
-Brown: Vcc
-Red: EncA
-Orange: EncB
-Yellow: Motor+
-Green: Motor-
 
 ### 5)Channel Relay:
 This product is a 2-channel relay module board with LED indicators, It can be controlled by microcontrollers such as Arduino, AVR, PIC, ARM any other microcontroller operating at 5V.
 
 ![](https://robokits.co.in/bmz_cache/d/ddf1fb778c5cad18fc054a33827f575c.image.350x262.jpg)
-
-Features:
-
-High quality double sided compact PCB.
-Opto-Isolated inputs, means your digital electronics is safe and noise free.
-This relay module is 5V active low.
-It is an 2-channel relay interface board, which can be controlled directly by a wide range of microcontrollers such as Arduino, AVR, PIC, ARM, PLC, etc.
-It is also able to control various appliances and other equipment with large current.
-Relay output maximum contact is AC250V 10A and DC30V 10A.
-Standard interface can be directly connected with microcontrollers.
-Red working status indicator lights are conducive to the safe use.
-Widely used for all MCU control, industrial sector, PLC control, smart home control.
-Technical Specifications:
-
-Working voltage: 5V
-Channel: 2 channel
-Item weight: 29g
-Item size: approx. 4.9 * 3.8 * 1.7cm
-
-
-### 6)Potentiometer 10k:
-
-An adjustable potentiometer, 10K Potentiometer Module can open up many interesting user interfaces. Turn the pot and the resistance changes. Connect VCC to an outer pin, GND to the other, and the center pin will have a voltage that varies from 0 to VCC depending on the rotation of the pot.
-
-Hook the center pin to an ADC on a microcontroller and get a variable input from the user.
-
-A potentiometer is Pre-mounted on a PCB board and 3 output berg connector pin are available for easy connections and disconnections of the module in your project.
-
-![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQsLzKH-ElFLvv7Yh_EpFOXkjjt7BogMfSlL0FNfQzTMr78Z5RAOU5WCvu-kEQRmKTALfxM68X7SA&usqp=CAc)
-
-Package Includes :
-1 x 10-K Potentiometer Module
-
 
 ### 7)Breadboard:
 
@@ -162,131 +81,23 @@ Solderless Breadboard accepts most electronic components, including integrated c
 
 ![](https://robokits.co.in/bmz_cache/d/d5a34fa5d0279518cab84dd557d997d0.image.350x256.jpg)
 
-Specification:
-
-830 Tie Points : consists of 630 Tie-Point Terminal Strip, 200 Tie-Point Distribution Strips
-26 separate 5 point terminals, plus 4 horizontal bus lines (Power Lines) of 50 test points each.
-Low static, plastic body
-Designed for 5000 insertions per point
-Breadboard size : 165mm (L) x 55mm (W)
-
-
 ### Wire stripper: Used to cut the wires.
-![](https://rukminim1.flixcart.com/image/312/312/jf2uqa80/cutter/x/k/d/stripper-gadget-deals-original-imaf3mkrtyhpumyf.jpeg?q=70)
+![](https://rukminim1.flixcart.com/image/312/312/jf2uqa80/cutter/x/k/d/stripper-gadget-deals-original-imaf3mkrtyhpumyf.jpeg?q=70).
 
-Specifications
-In The Box
-1 wire cutter
-General Brand
-Gadget Deals
-Model Number-stripper
-Type-Wire Cutter
-Color-Blue
-Handle Material-rubber
-Body Material-iron
-
-### Single Strand Wire:- The High-Quality 30AWG Silicone Wire 5m (Black) has a pretty small diameter as compared to the normal 20AWG wire used in RC projects for serving its specific purpose. This wire has low resistance and high current carrying capacity. These are also used in LiPO batteries to deliver power to ESC’s. You can purchase such high-performance LiPO’s from Robu.in.
-
-Ideal for your RC project. It is super flexible and soft with a high strand count which means it is great for use in restrictive and compact areas. The wire is the first priority tool for carrying current from one circuit to other while their current carrying capacity is dependent upon the size of the wire. So the High-Quality 30AWG Silicone Wire 5m (Black) has the considerable diameter to suit your application.
-
+### Single Strand Wire:- The High-Quality 30AWG Silicone Wire 5m (Black) has a pretty small diameter as compared to the normal 20AWG wire used in RC projects for serving its specific purpose. This wire has low resistance and high current carrying capacity. 
 ![](https://aws.robu.in/wp-content/uploads/2016/12/robu-10.jpg)
-Cable Length	
-5 Meter
-
-Cable Thickness	
-30 AWG
-
-Color	
-Black
-
-Conductor Construction	
-11/0.08
-
-Conductor Material	
-Tinned Copper
-
-Insulation Material	
-Silicone Rubber
-
-Net weight	
-32g
-
-Rated Temperature	
--60°C~+200°C
-
-Rated Voltage	
-600V
-
-Shipment Weight	
-0.04 kg
-
-Shipment Dimensions	
-10 x 8 x 4 cm
-
-### LED assorted colour:- Attribution→Durable &Super bright, Low heat&Energy-saving, Small size &Long lifespan.
-
-Ordered Classification→All 450pcs are divided in a plastic case with different compartment and labeled clearly. Also, it wil not mix them up because of different color lens.
-
-Wide Application→DIY LED Projects, School Science Experiments, Car Decorations, Electronic and Electrical Experiments, Signal Indicator, including Arduino Projects,etc.
-
-![](https://m.media-amazon.com/images/S/aplus-seller-content-images-us-east-1/ATVPDKIKX0DER/A4796MTJVO3KW/B073QMYKDM/LnQ29opiQuej._UX300_TTW__.jpg)
 
 ### TOY SERVO SG90:- 
 
-This is a great arduino high torque servo motor, which can turn to a specified position
-This little mini servo motor for Arduino is high in efficiency and power
-Servo motors are small in size, and because they have built-in circuitry to control their movement, they can be connected directly to an Arduino.
-Micro Robot Servo Motor - SG90 runs on electricity from a battery and spins at high RPM (rotations per minute) and very high torque
-The SG90 mini servo motor is lightweight, high-quality and lightning-fast.The servo is designed to work with almost all the radio control systems
 
-![](https://images-na.ssl-images-amazon.com/images/I/51338U6ryDL._SL1000_.jpg)
-
-### Stepper Motor driver:- MC542E is a cost-effective, high-performance bipolar two-phase micro-stepping driver, featuring PWM current control technology and superior performance over the M542/2M542/DM542 drivers, for applications requiring low noise and less heat. This helps to achieve low noise, low heat and high performance design requirements.
-
-Features:
-✅ PWM current control, two-phase sinusoidal current drive output;
-✅ Supply voltage up to 50VDC;
-✅ Output current peak up to 4.2A;
-✅ When the motor is stopped, the current will be halved automatically to reduce the heating value of the motor;
-✅ Can drive 4,6,8-wire two-phase, four-phase stepper motor;
-✅ High-speed opto coupler isolation signal input;
-✅ Output current 1.0A ~ 4.2A;
-✅ Output current setting is convenient;
-✅ Small beautifully dimensioned
-✅ Over-voltage, under-voltage, over-current protection.
-
-![](https://images-na.ssl-images-amazon.com/images/I/61JCGUQCMeL._SL1000_.jpg)
-
-Specification:
-● Technical Parameter: Supply Voltage: 24~50V DC (Typical 36 V).
-● Output Current (peak): Min 1.0 A, max 4.2A.
-● Mean current: 0.71-3A.
-● Cooling: Natural /mandatory.
-● Working Surrounding: Avoid dust, oil mist and corrosive gas.
-● Storage Temp: -10---80 deg.
-● Working Temp: Max 65 deg.
-● Surrounding Humidity: <80%RH without condensing and frost.
-● Model: MC542E
-
-Pack List:
-1x CNC Stepper Motor Driver MC542E
-1X Resistance
 
 ### Jummper wires: 
 Jumper wires
-A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering. Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment.[15]
-There are different types of jumper wires. Some have the same type of electrical connector at both ends, while others have different connectors. Some common connectors are:
-Solid tips – are used to connect on/with a breadboard or female header connector. The arrangement of the elements and ease of insertion on a breadboard allows increasing the mounting density of both components and jump wires without fear of short-circuits. The jump wires vary in size and color to distinguish the different working signals.
-Crocodile clips – are used, among other applications, to temporarily bridge sensors, buttons and other elements of prototypes with components or equipment that have arbitrary connectors, wires, screw terminals, etc.
-Banana connectors – are commonly used on test equipment for DC and low-frequency AC signals.
-Registered jack (RJnn) – are commonly used in telephone (RJ11) and computer networking (RJ45).
-RCA connectors – are often used for audio, low-resolution composite video signals, or other low-frequency applications requiring a shielded cable.
-RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
-
+A jumper wire is an electrical wire, or group of them in a cable, with a connector or pin at each end , which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering. 
 ![](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
 ### 12v 2A Adapter:-
-This power supply is a regulated center positive power supply has a compact size & light weight. Regulated stable voltage. SMPS based adapter power LED monitor (LED glow when in use) stabilized output, low ripple & low interference high efficiency & low energy consumption.
+This power supply is a regulated center positive power supply has a compact size & light weight. Regulated stable voltage. 
 ![](https://images-eu.ssl-images-amazon.com/images/I/71UvbWv4K0L._AC_SS350_.jpg)
 
 
