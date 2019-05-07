@@ -33,6 +33,8 @@ Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 
 # SUBSYSTEM 2:
 ## IMAGE-
+![subsystem 2](https://user-images.githubusercontent.com/46932755/57311840-08a2a800-710a-11e9-9d8a-b94b5cd723bf.png)
+
 
 ## FLOWCHART-
 ## CIRCUIT DIAGRAM-
@@ -51,6 +53,9 @@ Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 
 # SUBSYSTEM 3:
 ## IMAGE-
+
+![subsystem 3](https://user-images.githubusercontent.com/46932755/57311861-0fc9b600-710a-11e9-927d-aae6416b59bf.png)
+
 ## FLOWCHART-
 ## CIRCUIT DIAGRAM-
 
