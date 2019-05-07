@@ -1,1 +1,2 @@
-Functionality test report.
+Functionality test report:
+After testing, the dc motor runs accurately and rotates the conveyer. The IR sensor under the webcam would sense the object and stop the rotation of DC motor. The webcam would take snapshots as soon as the object comes under it and the conveyer stops. Further after sensing the colours and   execution of the matlab code the conveyer will start rotating again.
