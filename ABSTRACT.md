@@ -1,4 +1,0 @@
-## ABSTRACT
-
-         Automated machines have become increasingly powerful  in recent years. Dramatic breakthroughs in processing power along with the number of extra features include in these devices have opened the doors to a wide range of commercial possibilities. There are many illiterate labourers in industries for whom the mechanical processes has to be made easier involving less human interventions. Our prototype has been designed accordingly. Prototypes like this can be used as real time machines for sorting different objects. 
-         Our model involves the use of Image processing and Matlab working. We would sort the objects without using any kind of any RGB sensors which would be a unique aspect of our prototype. Working in Matlab was indeed a very interesting phase of our project. We also make use of the ARDUINO IDE SOFTWARE, wherein we could deal with all our electronic components.
