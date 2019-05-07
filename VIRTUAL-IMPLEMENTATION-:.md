@@ -1,5 +1,9 @@
 # SUBSYSTEM 1:
-## IMAGE-
+## IMAGE-![subsystem 1](https://user-images.githubusercontent.com/46962832/57310247-14d93600-7107-11e9-90a7-2847d5670b56.png)
+
+![subsytem_1 (1)](https://user-images.githubusercontent.com/46962832/57310278-20c4f800-7107-11e9-92db-92ffc8797e2c.png)
+
+
 
 
 ## FLOWCHART-
@@ -29,6 +33,7 @@ Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 
 # SUBSYSTEM 2:
 ## IMAGE-
+
 ## FLOWCHART-
 ## CIRCUIT DIAGRAM-
 ## BILL OF MATERIALS-
