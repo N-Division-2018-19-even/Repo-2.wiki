@@ -5,7 +5,8 @@
 
 ## CIRCUIT DIAGRAM OF ENTIRE SYSTEM:
 
-![](![](https://user-images.githubusercontent.com/46927306/54478614-18a0b880-483a-11e9-84f3-ae36d746dfc9.png) )
+![](https://user-images.githubusercontent.com/47204757/57358272-ae015e80-7192-11e9-8769-58df36750694.png)
+
 
 ## BOM OF FULL SYSTEM:
 Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
