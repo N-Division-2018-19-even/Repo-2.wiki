@@ -3,33 +3,31 @@
 ## FLOW CHART OF ENTIRE SYSTEM:
 ![picture1](https://user-images.githubusercontent.com/46932755/52656296-e1419380-2eaa-11e9-9c02-346660140693.png)
 ## CIRCUIT DIAGRAM OF ENTIRE SYSTEM:
-![](https://user-images.githubusercontent.com/46927306/54140676-2fb26580-444a-11e9-91f9-c92890803069.jpg)
+
+![](![](https://user-images.githubusercontent.com/46927306/54478614-18a0b880-483a-11e9-84f3-ae36d746dfc9.png) )
 
 ## BOM OF FULL SYSTEM:
 Sr.No|Name of the consumables|Specification|Quantity|Fabrication|
 -|-|-|-|-
-1|Wooden base|48*47 cm(Plywood)|1|Cutting, Sanding,Painting|
-2|Wooden plank|25*22 cm (Plywood)|1|Cutting, Sanding,Painting|
-3|Wooden plank|45*20cm(Plywood)|1|Cutting, Sanding,Painting|
+1|Wooden base|48x47 cm(Plywood)|1|Cutting, Sanding,Painting|
+2|Wooden plank|25x22 cm (Plywood)|1|Cutting, Sanding,Painting|
+3|Wooden plank|45x20cm(Plywood)|1|Cutting, Sanding,Painting|
 4|L clamps|2',1'|5,4|
-5|Bolt and nuts|M6*90mm,M3*25mm,M6*100mm,M4*50mm,M4*100|1,2,1,1,4,4|
-6|Acrylic sheet|1|laser cutting|
-7|Metal sheet|1|cutting, soldering|
-8|Metal sheet|1|cutting, soldering|
-9|DC Motor|1|
-10|Arduino|1|
-11|Jumper wires|..|
-12|Breadboard|1|
-13|Acrylic sheet|21cm*7cm|1|Laser cutting|
-14|Nuts and bolts|M4*20,M4*35|32,16|=|
-15|belt|=|=|=|			
-16|DC Motor|10 rpm|1|=|			
-17|Nylon rod|=|=|=|	
-18|Camera|=|1|=|			
-19|Foam sheet|=|=|cutting,champhering|	
-20|Foam sheet|=|=|+|		
-21|Gears (2:1 ratio)|=|=|+|		
-22|Nuts and bolts|=|=|+|	
-23|Servo motor|=|=|+|		
-24|Nylon rod|=|=|+|			
-
+5|Bolt and nuts|M6x90mm,M3x25mm,M6x100mm,M4x50mm,M4x100|1,2,1,1,4,4|
+6|Acrylic sheet|4 mm thick|1|laser cutting|
+7|Metal sheet|-|1|cutting, soldering|
+8|DC Motor|30 rpm|1|-|
+9|Arduino|-|1|-|
+10|Jumper wires|-|-|
+11|Breadboard|-|1|
+12|Acrylic sheet|21cmx7cm|1|Laser cutting|
+13|Nuts and bolts|M4x20,M4x35|32,16|-|
+14|belt|7 cm wide|-|-|			
+15|DC Motor|10 rpm|1|-|			
+16|Nylon rod|10 mm thick and 9cm long|2|-|	
+17|Camera|-|1|-|			
+18|Foam sheet|3mm thick, 10cm x 15cm|10|cutting|		
+19|Foam sheet|20cm X 30cm|2|-|		
+20|Gears| 2:1 ratio|2|-|		
+21|Nuts and bolts|M4 and M3|2 each|-|	
+22|Servo motor|MG 995|1|-|				
