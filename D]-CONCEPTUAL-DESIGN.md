@@ -1,14 +1,14 @@
 
 Problem definition:
 
-"Design a sorting machine; which is easy to use, sorts the objects based on shape, color and size. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort tennis balls, T.T balls and cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and black only. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
+"Design a sorting machine; which is easy to use, sorts the objects based on color. It should be accurate and quick at sorting. The process should be automated. Cost of machine should not exceed Rs. 4000, its dimensions should not go beyond 1.5 ft x 1.5 ft x 1.5 ft. It should sort cubes(of dimensions(cm) 4 x 4 x 4) and the colors considered for sorting should be green and red only. The sorter should provide with the count of each type of sorted object and also notify about the task completion."
 
 ### Inputs and outputs for the system
 INPUT|OUTPUT
 -|-
 Electrical energy|Heat
-Unsorted objects(T.T. balls, tennis balls and cubes)|Sorted objects
-Data|Count of sorted objects, Notification 
+Unsorted objects(cubes)|Sorted objects
+Data|Notification 
 
 ### BLACK BOX REPRESENTATION
 
@@ -74,6 +74,8 @@ Enter choice|Based on users choice either, begin with the above process again or
 ![](https://user-images.githubusercontent.com/47204757/53216094-6d0caa00-3679-11e9-884a-1f83023ad04f.jpg)
 
 **DESIGN 4 :** 
+
+
 ![model](https://user-images.githubusercontent.com/46932755/57328167-4fa29480-712e-11e9-9ae0-46845dec9641.png)
 
 
