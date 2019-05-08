@@ -12,7 +12,7 @@ Data|Notification
 
 ### BLACK BOX REPRESENTATION
 
-![](https://user-images.githubusercontent.com/47204757/52529109-1d8dbc00-2d12-11e9-9556-40dcf79a042b.jpg)
+![](https://user-images.githubusercontent.com/47204757/57343271-4500f300-7160-11e9-88fc-e9aa4ba19553.jpg)
 
 ### Main Functions of the system
 1) Placing
