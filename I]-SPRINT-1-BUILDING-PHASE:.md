@@ -45,28 +45,46 @@ void loop()
 
   if( digitalRead(ir_1)== LOW || digitalRead(ir_2) == LOW)
 
+
   {
     dc_01_off();
   }
+
   else
+
   {
     dc_01_on();
   }
+
 }
+
 
 void dc_01_on()
+
 {
+
   digitalWrite(6,HIGH);
+
   digitalWrite(7,LOW);
+
   delay (500);
+
 }
 
+
 void dc_01_off()
+
 {
+
   digitalWrite(6,LOW);
+
   digitalWrite(7,LOW);
+
   delay (500);
+
+
 }
+
 
 ***
 
