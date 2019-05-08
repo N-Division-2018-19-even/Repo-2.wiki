@@ -1,7 +1,8 @@
 ## IMAGE OF ASSEMBLY OF ENTIRE SYSTEM:
 ![Screenshot (12)](https://user-images.githubusercontent.com/46932755/57311874-16582d80-710a-11e9-9b80-75512d7968db.png)
 ## FLOW CHART OF ENTIRE SYSTEM:
-![picture1](https://user-images.githubusercontent.com/46932755/52656296-e1419380-2eaa-11e9-9c02-346660140693.png)
+![flowwchart](https://user-images.githubusercontent.com/46932755/57354762-fd8f5c80-7189-11e9-9dac-0717bcfe1a6e.png)
+
 ## CIRCUIT DIAGRAM OF ENTIRE SYSTEM:
 
 ![](![](https://user-images.githubusercontent.com/46927306/54478614-18a0b880-483a-11e9-84f3-ae36d746dfc9.png) )
