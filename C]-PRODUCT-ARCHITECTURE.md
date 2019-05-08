@@ -50,7 +50,7 @@ Spatial interaction : These systems are going to be connected in order to pass o
 
 **Subsystem 2 and 3 :**
 
-Data interaction : Data signals will flow from subsystem 2 to subsystem 3 to notify the user once the work is completed. Also the count of every sorted material is provided to subsystem 3 by the subsystem 2. 
+Data interaction : Data signals will flow from subsystem 2 to subsystem 3 to notify the user once the work is completed.  
 
 Material interaction : Sorted materials will move from subsystem 2 to subsystem 3 and get stored in their respective containers.
 
@@ -72,8 +72,8 @@ Spatial Interaction|0|1
 
 **Subsystem 2 and 3 :**
 
-Data interaction : Data signals will flow from subsystem 2 to subsystem 3 to notify the user once the work is completed. Also the count of every sorted material is provided to subsystem 3 by the subsystem 2. 
+Data interaction : Data signals will flow from subsystem 2 to subsystem 3 to notify the user once the work is completed. 
 
 Material interaction : Sorted materials will move from subsystem 2 to subsystem 3 and get stored in their respective containers.
 
-Spatial Interaction : Since the materials need to flow from  subsystem 2 to subsystem 3, both the systems will be attached.The sorted objects will enter the sub system 3 for the further notification and counting.
+Spatial Interaction : Since the materials need to flow from  subsystem 2 to subsystem 3, both the systems will be attached.The sorted objects will enter the sub system 3.
